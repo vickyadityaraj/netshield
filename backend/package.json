@@ -1,0 +1,11 @@
+{
+  "name": "netshield-backend",
+  "version": "1.0.0",
+  "description": "Backend service for NetShield connection monitoring and firewall control",
+  "main": "server.js",
+  "private": true,
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}

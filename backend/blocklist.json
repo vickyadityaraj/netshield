@@ -1,0 +1,49 @@
+{
+  "windows_core": [
+    "v10.events.data.microsoft.com",
+    "v20.events.data.microsoft.com",
+    "telemetry.microsoft.com",
+    "watson.telemetry.microsoft.com",
+    "settings-win.data.microsoft.com",
+    "v10.vortex-win.data.microsoft.com",
+    "diagnostics.support.microsoft.com",
+    "choice.microsoft.com",
+    "choice.microsoft.com.nstac.net",
+    "df.telemetry.microsoft.com",
+    "reports.wes.df.telemetry.microsoft.com",
+    "sqm.telemetry.microsoft.com",
+    "sqm.df.telemetry.microsoft.com",
+    "telemetry.urs.microsoft.com",
+    "survey.watson.microsoft.com",
+    "watson.ppe.telemetry.microsoft.com",
+    "statsfe1.ws.microsoft.com",
+    "statsfe2.ws.microsoft.com"
+  ],
+  "windows_extra": [
+    "settings-sandbox.data.microsoft.com",
+    "telemetry.appex.bing.net",
+    "feedback.windows.com",
+    "feedback.microsoft-hohm.com",
+    "diagnosticssandbox.support.microsoft.com"
+  ],
+  "office_teams": [
+    "diagnostics.office.com",
+    "ocas.telemetry.microsoft.com",
+    "telemetry.office.com",
+    "nexus.officeapps.live.com",
+    "officeclient.microsoft.com",
+    "config.teams.microsoft.com",
+    "teams.events.data.microsoft.com"
+  ],
+  "ad_networks": [
+    "a.ads2.msn.com",
+    "b.ads2.msn.com",
+    "ad.doubleclick.net",
+    "googleads.g.doubleclick.net",
+    "pagead2.googlesyndication.com",
+    "pubads.g.doubleclick.net",
+    "securepubads.g.doubleclick.net",
+    "ads.msn.com",
+    "rad.msn.com"
+  ]
+}
